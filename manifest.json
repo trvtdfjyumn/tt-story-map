@@ -1,0 +1,11 @@
+{
+    "display_name": "剧情地图",
+    "loading_order": 54,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "story-map",
+    "version": "0.1.0",
+    "homePage": ""
+}
